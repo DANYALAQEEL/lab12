@@ -1,0 +1,9 @@
+# Thread 3 — Write, truncate, memory map
+create gamma.txt
+open gamma.txt,w
+write_to_file gamma.txt,12345678901234567890
+close gamma.txt
+open gamma.txt,w
+truncate_file gamma.txt,5
+close gamma.txt
+show_memory_map

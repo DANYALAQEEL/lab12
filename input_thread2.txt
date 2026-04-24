@@ -1,0 +1,11 @@
+# Thread 2 — Directory operations
+mkdir logs
+mkdir subdir
+chdir subdir
+create beta.txt
+open beta.txt,w
+write_to_file beta.txt,Hello from thread 2
+close beta.txt
+open beta.txt,r
+read_from_file beta.txt
+chdir ..

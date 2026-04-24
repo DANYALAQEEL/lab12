@@ -1,0 +1,8 @@
+# Thread 1 — Read operations and memory map
+create alpha.txt
+open alpha.txt,w
+write_to_file alpha.txt,Welcome to VFS
+close alpha.txt
+open alpha.txt,r
+read_from_file alpha.txt
+show_memory_map

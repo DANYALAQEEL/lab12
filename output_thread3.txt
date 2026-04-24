@@ -1,0 +1,20 @@
+=== Thread 3 Output ===
+
+[OK] create gamma.txt
+[OK] open gamma.txt (w)
+[OK] write_to_file gamma.txt
+[OK] close gamma.txt
+[OK] open gamma.txt (w)
+[ERROR] Bad arguments for 'truncate_file': 'charmap' codec can't encode character '\u2192' in position 29: character maps to <undefined>
+[OK] close gamma.txt
+Memory Map:
+Usage: 2/1024 blocks (0.2%)
+Address | Size | Name
+------------------------------
+N/A     | 64   | // (metadata)
+N/A     | 64   | //logs/ (metadata)
+N/A     | 64   | //subdir/ (metadata)
+N/A     | 19   | //subdir/beta.txt
+N/A     | 5    | //gamma.txt
+
+=== Thread 3 Done ===

@@ -1,0 +1,14 @@
+=== Thread 2 Output ===
+
+[OK] mkdir logs
+[OK] mkdir subdir
+[OK] chdir subdir
+[OK] create beta.txt
+[OK] open beta.txt (w)
+[OK] write_to_file beta.txt
+[OK] close beta.txt
+[OK] open beta.txt (r)
+[OK] read_from_file beta.txt: Hello from thread 2
+[OK] chdir ..
+
+=== Thread 2 Done ===
